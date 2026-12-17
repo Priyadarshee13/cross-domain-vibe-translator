@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+numpy
+pandas
+scikit-learn
+sentence-transformers
+transformers
+torch
+pillow
+librosa
+soundfile
+python-dotenv
+pytest
+httpx
