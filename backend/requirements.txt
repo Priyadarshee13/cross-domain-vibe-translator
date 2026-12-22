@@ -8,6 +8,9 @@ scikit-learn
 sentence-transformers
 transformers
 torch
+torchvision
+open_clip_torch
+opencv-python-headless
 pillow
 librosa
 soundfile
