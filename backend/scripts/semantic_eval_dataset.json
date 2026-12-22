@@ -1,0 +1,982 @@
+[
+    {
+        "id": "happy_01",
+        "category": "happy",
+        "text": "I feel incredibly happy today.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_02",
+        "category": "happy",
+        "text": "Winning the competition made my entire week.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_03",
+        "category": "happy",
+        "text": "I am excited about the wonderful news.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_04",
+        "category": "happy",
+        "text": "Spending time with my friends makes me smile.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_05",
+        "category": "happy",
+        "text": "Today has been one of the best days of my life.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_06",
+        "category": "happy",
+        "text": "I cannot stop smiling after hearing the good news.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_07",
+        "category": "happy",
+        "text": "Everything feels amazing and full of possibilities.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_08",
+        "category": "happy",
+        "text": "I am grateful for all the beautiful things in my life.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_09",
+        "category": "happy",
+        "text": "The celebration filled everyone with happiness.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "happy_10",
+        "category": "happy",
+        "text": "I feel cheerful, energetic, and optimistic about tomorrow.",
+        "expected_features": {
+            "valence": 0.9,
+            "arousal": 0.75,
+            "warmth": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_01",
+        "category": "sad",
+        "text": "I feel lonely and empty inside.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_02",
+        "category": "sad",
+        "text": "I miss the people who are no longer with me.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_03",
+        "category": "sad",
+        "text": "Nothing seems to make me happy anymore.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_04",
+        "category": "sad",
+        "text": "The memories make me feel deeply sad.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_05",
+        "category": "sad",
+        "text": "I wish things had turned out differently.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_06",
+        "category": "sad",
+        "text": "I feel disappointed and emotionally exhausted.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_07",
+        "category": "sad",
+        "text": "The quiet room reminds me of everything I lost.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_08",
+        "category": "sad",
+        "text": "I cannot stop thinking about that painful goodbye.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_09",
+        "category": "sad",
+        "text": "Today feels heavy and difficult to get through.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sad_10",
+        "category": "sad",
+        "text": "I feel like crying but cannot explain why.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.2,
+            "darkness": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_01",
+        "category": "anger",
+        "text": "I am furious about the unfair treatment.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_02",
+        "category": "anger",
+        "text": "It makes me angry when people refuse to listen.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_03",
+        "category": "anger",
+        "text": "I cannot tolerate this disrespect anymore.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_04",
+        "category": "anger",
+        "text": "The situation is completely unacceptable.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_05",
+        "category": "anger",
+        "text": "I am frustrated because nobody takes responsibility.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_06",
+        "category": "anger",
+        "text": "His behavior made me extremely irritated.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_07",
+        "category": "anger",
+        "text": "I am tired of dealing with these repeated mistakes.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_08",
+        "category": "anger",
+        "text": "That decision was unfair and completely unnecessary.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_09",
+        "category": "anger",
+        "text": "I strongly disagree with what happened.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "anger_10",
+        "category": "anger",
+        "text": "The constant interruptions are driving me crazy.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.85,
+            "tension": 0.8
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_01",
+        "category": "fear",
+        "text": "I am terrified of what might happen next.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_02",
+        "category": "fear",
+        "text": "Walking alone in the dark makes me nervous.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_03",
+        "category": "fear",
+        "text": "I fear that something terrible is about to happen.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_04",
+        "category": "fear",
+        "text": "My heart races whenever I hear strange noises.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_05",
+        "category": "fear",
+        "text": "I feel anxious about the uncertain future.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_06",
+        "category": "fear",
+        "text": "The possibility of losing everything scares me.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_07",
+        "category": "fear",
+        "text": "I am worried about the dangerous situation.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_08",
+        "category": "fear",
+        "text": "Something about this place makes me uncomfortable.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_09",
+        "category": "fear",
+        "text": "I feel nervous before entering the abandoned building.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "fear_10",
+        "category": "fear",
+        "text": "The sudden silence made everyone feel uneasy.",
+        "expected_features": {
+            "valence": 0.1,
+            "arousal": 0.9,
+            "tension": 0.85
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_01",
+        "category": "nature",
+        "text": "Birds sing peacefully in the green forest.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_02",
+        "category": "nature",
+        "text": "The sunlight passes gently through the trees.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_03",
+        "category": "nature",
+        "text": "Fresh flowers bloom beside the flowing river.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_04",
+        "category": "nature",
+        "text": "The mountains are covered with lush green vegetation.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_05",
+        "category": "nature",
+        "text": "A gentle breeze moves through the tall grass.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_06",
+        "category": "nature",
+        "text": "The forest smells fresh after the rainfall.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_07",
+        "category": "nature",
+        "text": "Clear water flows between the rocks.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_08",
+        "category": "nature",
+        "text": "The garden is filled with colourful flowers.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_09",
+        "category": "nature",
+        "text": "Wild animals move quietly through the forest.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nature_10",
+        "category": "nature",
+        "text": "The peaceful landscape is surrounded by trees and hills.",
+        "expected_features": {
+            "organicness": 0.9,
+            "warmth": 0.7
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_01",
+        "category": "nostalgia",
+        "text": "I miss playing outside with my childhood friends.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_02",
+        "category": "nostalgia",
+        "text": "That old photograph reminds me of my school days.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_03",
+        "category": "nostalgia",
+        "text": "I wish I could visit my childhood home again.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_04",
+        "category": "nostalgia",
+        "text": "The familiar smell reminds me of my grandmother.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_05",
+        "category": "nostalgia",
+        "text": "Those songs take me back to simpler times.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_06",
+        "category": "nostalgia",
+        "text": "I often remember the summers spent with my cousins.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_07",
+        "category": "nostalgia",
+        "text": "The old playground brings back so many memories.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_08",
+        "category": "nostalgia",
+        "text": "I miss the days when everything felt simple.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_09",
+        "category": "nostalgia",
+        "text": "Looking through my childhood albums makes me emotional.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "nostalgia_10",
+        "category": "nostalgia",
+        "text": "That familiar street reminds me of my younger years.",
+        "expected_features": {
+            "nostalgia": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_01",
+        "category": "playfulness",
+        "text": "We spent the afternoon laughing at silly jokes.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_02",
+        "category": "playfulness",
+        "text": "His funny expressions made everyone laugh.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_03",
+        "category": "playfulness",
+        "text": "Let's play a ridiculous game and have some fun.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_04",
+        "category": "playfulness",
+        "text": "She enjoys making harmless jokes with her friends.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_05",
+        "category": "playfulness",
+        "text": "Everyone was laughing during the playful conversation.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_06",
+        "category": "playfulness",
+        "text": "The children chased each other around the garden.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_07",
+        "category": "playfulness",
+        "text": "He made a hilarious joke at the perfect moment.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_08",
+        "category": "playfulness",
+        "text": "We decided to turn the boring task into a fun challenge.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_09",
+        "category": "playfulness",
+        "text": "Their conversation was full of jokes and laughter.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "playfulness_10",
+        "category": "playfulness",
+        "text": "I love playful conversations that make people smile.",
+        "expected_features": {
+            "playfulness": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_01",
+        "category": "cinematic",
+        "text": "A lone figure walks through the foggy city at midnight.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_02",
+        "category": "cinematic",
+        "text": "The camera slowly moves toward the abandoned mansion.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_03",
+        "category": "cinematic",
+        "text": "Golden sunlight illuminates the battlefield.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_04",
+        "category": "cinematic",
+        "text": "A dramatic storm approaches the isolated village.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_05",
+        "category": "cinematic",
+        "text": "The final scene fades into complete darkness.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_06",
+        "category": "cinematic",
+        "text": "A mysterious character stands beneath the flickering streetlight.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_07",
+        "category": "cinematic",
+        "text": "The enormous mountains rise behind the ancient castle.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_08",
+        "category": "cinematic",
+        "text": "A dramatic silence fills the empty theatre.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_09",
+        "category": "cinematic",
+        "text": "The scene unfolds beneath a blood-red sunset.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "cinematic_10",
+        "category": "cinematic",
+        "text": "A distant silhouette disappears into the mist.",
+        "expected_features": {
+            "cinematic": 0.9
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_01",
+        "category": "neutral",
+        "text": "The meeting starts at ten in the morning.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_02",
+        "category": "neutral",
+        "text": "There are five books on the table.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_03",
+        "category": "neutral",
+        "text": "The train arrives at the station every hour.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_04",
+        "category": "neutral",
+        "text": "I bought groceries from the nearby shop.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_05",
+        "category": "neutral",
+        "text": "The computer needs a software update.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_06",
+        "category": "neutral",
+        "text": "The classroom has thirty students.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_07",
+        "category": "neutral",
+        "text": "Water boils at approximately one hundred degrees Celsius.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_08",
+        "category": "neutral",
+        "text": "The assignment must be submitted on Friday.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_09",
+        "category": "neutral",
+        "text": "The library closes at eight in the evening.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "neutral_10",
+        "category": "neutral",
+        "text": "My phone battery is currently at sixty percent.",
+        "expected_features": {
+            "valence": 0.5,
+            "arousal": 0.2
+        },
+        "evaluation_type": "scored"
+    },
+    {
+        "id": "sarcasm_ambiguity_01",
+        "category": "sarcasm_ambiguity",
+        "text": "Wonderful, another assignment to finish tonight.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_02",
+        "category": "sarcasm_ambiguity",
+        "text": "I just love waiting for hours without any updates.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_03",
+        "category": "sarcasm_ambiguity",
+        "text": "What a brilliant idea, completely wasting everyone's time.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_04",
+        "category": "sarcasm_ambiguity",
+        "text": "I am fine, everything is absolutely perfect.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_05",
+        "category": "sarcasm_ambiguity",
+        "text": "That was exactly what I needed today.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_06",
+        "category": "sarcasm_ambiguity",
+        "text": "Some days are good, and some days are difficult.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_07",
+        "category": "sarcasm_ambiguity",
+        "text": "I do not know whether to laugh or cry.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_08",
+        "category": "sarcasm_ambiguity",
+        "text": "It was an interesting experience, to say the least.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_09",
+        "category": "sarcasm_ambiguity",
+        "text": "Maybe things will improve, or maybe they will not.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    },
+    {
+        "id": "sarcasm_ambiguity_10",
+        "category": "sarcasm_ambiguity",
+        "text": "I expected something different, but here we are.",
+        "expected_features": null,
+        "evaluation_type": "exploratory"
+    }
+]

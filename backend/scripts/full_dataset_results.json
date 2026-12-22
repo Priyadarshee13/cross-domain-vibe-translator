@@ -1,0 +1,1702 @@
+[
+    {
+        "id": "happy_01",
+        "category": "happy",
+        "text": "I feel incredibly happy today.",
+        "features": {
+            "valence": 0.9441912869637441,
+            "arousal": 0.7477597386646009,
+            "dominance": 0.44519908670223696,
+            "warmth": 0.7055760413299268,
+            "darkness": 0.0795687306159167,
+            "tension": 0.13155575913765047,
+            "organicness": 0.5029847602644754,
+            "nostalgia": 0.498339048177127,
+            "playfulness": 0.7517377318034316,
+            "cinematic": 0.4380710318688301
+        }
+    },
+    {
+        "id": "happy_02",
+        "category": "happy",
+        "text": "Winning the competition made my entire week.",
+        "features": {
+            "valence": 0.9273378395079825,
+            "arousal": 0.7368993694306138,
+            "dominance": 0.7604395668609356,
+            "warmth": 0.5900436175477435,
+            "darkness": 0.22797896544058818,
+            "tension": 0.4310936138618936,
+            "organicness": 0.4523847588762687,
+            "nostalgia": 0.5414795076887109,
+            "playfulness": 0.6927003478875237,
+            "cinematic": 0.6608277864924232
+        }
+    },
+    {
+        "id": "happy_03",
+        "category": "happy",
+        "text": "I am excited about the wonderful news.",
+        "features": {
+            "valence": 0.9424209142555291,
+            "arousal": 0.7482352705527029,
+            "dominance": 0.6740029324273259,
+            "warmth": 0.7332798491776378,
+            "darkness": 0.20715030649523666,
+            "tension": 0.46610068316650516,
+            "organicness": 0.4721773729055396,
+            "nostalgia": 0.04397668255155224,
+            "playfulness": 0.8216703301936765,
+            "cinematic": 0.5942152460768136
+        }
+    },
+    {
+        "id": "happy_04",
+        "category": "happy",
+        "text": "Spending time with my friends makes me smile.",
+        "features": {
+            "valence": 0.9375692317260336,
+            "arousal": 0.7392707123299587,
+            "dominance": 0.6326147758170694,
+            "warmth": 0.7749491325774308,
+            "darkness": 0.1078276965717368,
+            "tension": 0.16275858298050033,
+            "organicness": 0.5588553901066861,
+            "nostalgia": 0.5244487149312076,
+            "playfulness": 0.9320592929860984,
+            "cinematic": 0.6375844706924094
+        }
+    },
+    {
+        "id": "happy_05",
+        "category": "happy",
+        "text": "Today has been one of the best days of my life.",
+        "features": {
+            "valence": 0.9391564280095621,
+            "arousal": 0.7425069068640962,
+            "dominance": 0.6285522591889712,
+            "warmth": 0.7321481752532853,
+            "darkness": 0.15692530273788957,
+            "tension": 0.2031754972124622,
+            "organicness": 0.46531686113393533,
+            "nostalgia": 0.7231251780930692,
+            "playfulness": 0.715973806157827,
+            "cinematic": 0.5245807191541596
+        }
+    },
+    {
+        "id": "happy_06",
+        "category": "happy",
+        "text": "I cannot stop smiling after hearing the good news.",
+        "features": {
+            "valence": 0.9418501480368479,
+            "arousal": 0.7458816041106825,
+            "dominance": 0.6236662375136532,
+            "warmth": 0.5914593036430768,
+            "darkness": 0.1383431490378821,
+            "tension": 0.28747479620536526,
+            "organicness": 0.5709662813322963,
+            "nostalgia": 0.39985954199992235,
+            "playfulness": 0.8817131804943219,
+            "cinematic": 0.7157785734135808
+        }
+    },
+    {
+        "id": "happy_07",
+        "category": "happy",
+        "text": "Everything feels amazing and full of possibilities.",
+        "features": {
+            "valence": 0.606274957096631,
+            "arousal": 0.7813687125268308,
+            "dominance": 0.49958761045747113,
+            "warmth": 0.7222769625051095,
+            "darkness": 0.19856094564646945,
+            "tension": 0.23065415178522727,
+            "organicness": 0.607974018267946,
+            "nostalgia": 0.4484203420211378,
+            "playfulness": 0.7002112537779778,
+            "cinematic": 0.595273669450241
+        }
+    },
+    {
+        "id": "happy_08",
+        "category": "happy",
+        "text": "I am grateful for all the beautiful things in my life.",
+        "features": {
+            "valence": 0.9025067308241457,
+            "arousal": 0.7261387565180512,
+            "dominance": 0.5787281433506694,
+            "warmth": 0.918087703102685,
+            "darkness": 0.038431058871362826,
+            "tension": 0.13225814115507553,
+            "organicness": 0.7561260002998467,
+            "nostalgia": 0.7266070417077288,
+            "playfulness": 0.7925516312578104,
+            "cinematic": 0.5607708941757247
+        }
+    },
+    {
+        "id": "happy_09",
+        "category": "happy",
+        "text": "The celebration filled everyone with happiness.",
+        "features": {
+            "valence": 0.9384930274770897,
+            "arousal": 0.7418052068889914,
+            "dominance": 0.5679361080167102,
+            "warmth": 0.8874369636688283,
+            "darkness": 0.02873157554426748,
+            "tension": 0.18500182066352505,
+            "organicness": 0.5881176616151739,
+            "nostalgia": 0.6775500060714322,
+            "playfulness": 0.9044386106518855,
+            "cinematic": 0.6992783806287519
+        }
+    },
+    {
+        "id": "happy_10",
+        "category": "happy",
+        "text": "I feel cheerful, energetic, and optimistic about tomorrow.",
+        "features": {
+            "valence": 0.9445267463140623,
+            "arousal": 0.7472003322605197,
+            "dominance": 0.6056139869431615,
+            "warmth": 0.7103957962108687,
+            "darkness": 0.0739099405697607,
+            "tension": 0.10373373003204289,
+            "organicness": 0.5562175823158038,
+            "nostalgia": 0.18040094313471572,
+            "playfulness": 0.616686307040158,
+            "cinematic": 0.22487014593936505
+        }
+    },
+    {
+        "id": "sad_01",
+        "category": "sad",
+        "text": "I feel lonely and empty inside.",
+        "features": {
+            "valence": 0.10419176664988794,
+            "arousal": 0.20308137141986393,
+            "dominance": 0.0852669917625227,
+            "warmth": 0.30264587286767364,
+            "darkness": 0.4590746032732519,
+            "tension": 0.2079827819159592,
+            "organicness": 0.5997417906874355,
+            "nostalgia": 0.5646029408912772,
+            "playfulness": 0.4856782031266487,
+            "cinematic": 0.36364260423295064
+        }
+    },
+    {
+        "id": "sad_02",
+        "category": "sad",
+        "text": "I miss the people who are no longer with me.",
+        "features": {
+            "valence": 0.10722849902738968,
+            "arousal": 0.20387101673977048,
+            "dominance": 0.14228362413603496,
+            "warmth": 0.3249991841055555,
+            "darkness": 0.6069956978448923,
+            "tension": 0.5235137369594307,
+            "organicness": 0.519806814345342,
+            "nostalgia": 0.9518943561655376,
+            "playfulness": 0.721848530553925,
+            "cinematic": 0.6490368701017809
+        }
+    },
+    {
+        "id": "sad_03",
+        "category": "sad",
+        "text": "Nothing seems to make me happy anymore.",
+        "features": {
+            "valence": 0.6841656490936603,
+            "arousal": 0.5847582240447057,
+            "dominance": 0.12783577751305975,
+            "warmth": 0.3451041797992579,
+            "darkness": 0.1877138347056191,
+            "tension": 0.19823656319234098,
+            "organicness": 0.6199827985837892,
+            "nostalgia": 0.7325366231725157,
+            "playfulness": 0.8096092704648127,
+            "cinematic": 0.5057275695543769
+        }
+    },
+    {
+        "id": "sad_04",
+        "category": "sad",
+        "text": "The memories make me feel deeply sad.",
+        "features": {
+            "valence": 0.10642726196481295,
+            "arousal": 0.20351616479433426,
+            "dominance": 0.18210057260021204,
+            "warmth": 0.4512803811575245,
+            "darkness": 0.6099091211469336,
+            "tension": 0.6303052798502343,
+            "organicness": 0.4979535604546438,
+            "nostalgia": 0.9869230610884503,
+            "playfulness": 0.7294910766737186,
+            "cinematic": 0.9182643891176994
+        }
+    },
+    {
+        "id": "sad_05",
+        "category": "sad",
+        "text": "I wish things had turned out differently.",
+        "features": {
+            "valence": 0.427580406162442,
+            "arousal": 0.4936348312179103,
+            "dominance": 0.357071136419057,
+            "warmth": 0.3537824361725719,
+            "darkness": 0.4982829459454765,
+            "tension": 0.5581416395971341,
+            "organicness": 0.491232496726085,
+            "nostalgia": 0.7279864612831358,
+            "playfulness": 0.6331428280264333,
+            "cinematic": 0.4422995065278872
+        }
+    },
+    {
+        "id": "sad_06",
+        "category": "sad",
+        "text": "I feel disappointed and emotionally exhausted.",
+        "features": {
+            "valence": 0.10456845282277105,
+            "arousal": 0.20377467848520348,
+            "dominance": 0.11083267263647514,
+            "warmth": 0.1805025785456875,
+            "darkness": 0.5343524266758862,
+            "tension": 0.46692398768820725,
+            "organicness": 0.5620879023378071,
+            "nostalgia": 0.5613668929615461,
+            "playfulness": 0.5554469023255991,
+            "cinematic": 0.4591554196111739
+        }
+    },
+    {
+        "id": "sad_07",
+        "category": "sad",
+        "text": "The quiet room reminds me of everything I lost.",
+        "features": {
+            "valence": 0.2012041570492713,
+            "arousal": 0.21812307375488954,
+            "dominance": 0.2814757313163473,
+            "warmth": 0.3781201578819472,
+            "darkness": 0.6966622404523893,
+            "tension": 0.32396294008078597,
+            "organicness": 0.4228061078924173,
+            "nostalgia": 0.9433360900624983,
+            "playfulness": 0.5691132209699925,
+            "cinematic": 0.8010656683313631
+        }
+    },
+    {
+        "id": "sad_08",
+        "category": "sad",
+        "text": "I cannot stop thinking about that painful goodbye.",
+        "features": {
+            "valence": 0.11063690417025712,
+            "arousal": 0.21225420115765736,
+            "dominance": 0.16295066317127702,
+            "warmth": 0.31432185769459375,
+            "darkness": 0.5968673505564467,
+            "tension": 0.4674426139557585,
+            "organicness": 0.6554342288117094,
+            "nostalgia": 0.9458440238627722,
+            "playfulness": 0.6788680452713144,
+            "cinematic": 0.8347713624167022
+        }
+    },
+    {
+        "id": "sad_09",
+        "category": "sad",
+        "text": "Today feels heavy and difficult to get through.",
+        "features": {
+            "valence": 0.10607819352809922,
+            "arousal": 0.2247717790314845,
+            "dominance": 0.18493501195295325,
+            "warmth": 0.44421821675119827,
+            "darkness": 0.3530705542633228,
+            "tension": 0.4525946986790007,
+            "organicness": 0.4371366102737668,
+            "nostalgia": 0.6864659781916689,
+            "playfulness": 0.2392805652003978,
+            "cinematic": 0.45339956122567654
+        }
+    },
+    {
+        "id": "sad_10",
+        "category": "sad",
+        "text": "I feel like crying but cannot explain why.",
+        "features": {
+            "valence": 0.11086814512273208,
+            "arousal": 0.21401158036634765,
+            "dominance": 0.1396892416075606,
+            "warmth": 0.29448017688969635,
+            "darkness": 0.5953199441078232,
+            "tension": 0.6869858846692017,
+            "organicness": 0.5193341855558363,
+            "nostalgia": 0.8703041367680211,
+            "playfulness": 0.618118730025908,
+            "cinematic": 0.8572528732846865
+        }
+    },
+    {
+        "id": "anger_01",
+        "category": "anger",
+        "text": "I am furious about the unfair treatment.",
+        "features": {
+            "valence": 0.12708968945925642,
+            "arousal": 0.8454054406093917,
+            "dominance": 0.2430114130579761,
+            "warmth": 0.18160736367577543,
+            "darkness": 0.5240645983951198,
+            "tension": 0.5376081354713558,
+            "organicness": 0.525642331027967,
+            "nostalgia": 0.5129469221189891,
+            "playfulness": 0.25472447373712864,
+            "cinematic": 0.47524236545772364
+        }
+    },
+    {
+        "id": "anger_02",
+        "category": "anger",
+        "text": "It makes me angry when people refuse to listen.",
+        "features": {
+            "valence": 0.12679480063172516,
+            "arousal": 0.8449441372235971,
+            "dominance": 0.35015269498537777,
+            "warmth": 0.1856708438731669,
+            "darkness": 0.6134502036779279,
+            "tension": 0.3742960708799723,
+            "organicness": 0.4873622514072476,
+            "nostalgia": 0.7656193140137576,
+            "playfulness": 0.24200509561737188,
+            "cinematic": 0.2929275614907119
+        }
+    },
+    {
+        "id": "anger_03",
+        "category": "anger",
+        "text": "I cannot tolerate this disrespect anymore.",
+        "features": {
+            "valence": 0.13820218956823632,
+            "arousal": 0.7084290554920685,
+            "dominance": 0.3545864914538875,
+            "warmth": 0.2883954382812411,
+            "darkness": 0.5329954336834033,
+            "tension": 0.39850784676036904,
+            "organicness": 0.5175781438158814,
+            "nostalgia": 0.8718185715946091,
+            "playfulness": 0.5523686980496231,
+            "cinematic": 0.6055527557964345
+        }
+    },
+    {
+        "id": "anger_04",
+        "category": "anger",
+        "text": "The situation is completely unacceptable.",
+        "features": {
+            "valence": 0.1655728970256662,
+            "arousal": 0.5621283121550218,
+            "dominance": 0.3327988607223491,
+            "warmth": 0.18780678085676433,
+            "darkness": 0.6966258489073063,
+            "tension": 0.41011903967213803,
+            "organicness": 0.39946919777733014,
+            "nostalgia": 0.2854157254835359,
+            "playfulness": 0.2052550146221568,
+            "cinematic": 0.13867612490546943
+        }
+    },
+    {
+        "id": "anger_05",
+        "category": "anger",
+        "text": "I am frustrated because nobody takes responsibility.",
+        "features": {
+            "valence": 0.1282613995533855,
+            "arousal": 0.8355633604300512,
+            "dominance": 0.3218216694264363,
+            "warmth": 0.17263760040834641,
+            "darkness": 0.4777447988621143,
+            "tension": 0.6219802597550761,
+            "organicness": 0.4058998659837902,
+            "nostalgia": 0.11513766362622321,
+            "playfulness": 0.09359256950013077,
+            "cinematic": 0.11669236897854518
+        }
+    },
+    {
+        "id": "anger_06",
+        "category": "anger",
+        "text": "His behavior made me extremely irritated.",
+        "features": {
+            "valence": 0.13338522919596307,
+            "arousal": 0.821452173865791,
+            "dominance": 0.3844255830315737,
+            "warmth": 0.10355368241771515,
+            "darkness": 0.6648418789327624,
+            "tension": 0.6318091365840036,
+            "organicness": 0.5756159985747289,
+            "nostalgia": 0.755935533174465,
+            "playfulness": 0.4214890848225646,
+            "cinematic": 0.4407015016785753
+        }
+    },
+    {
+        "id": "anger_07",
+        "category": "anger",
+        "text": "I am tired of dealing with these repeated mistakes.",
+        "features": {
+            "valence": 0.1481861207099875,
+            "arousal": 0.2550089412203896,
+            "dominance": 0.337863236239706,
+            "warmth": 0.2623423375234514,
+            "darkness": 0.574088332508044,
+            "tension": 0.4751206860216335,
+            "organicness": 0.44903791441316193,
+            "nostalgia": 0.4125286420698772,
+            "playfulness": 0.47468952944785947,
+            "cinematic": 0.1871251433154452
+        }
+    },
+    {
+        "id": "anger_08",
+        "category": "anger",
+        "text": "That decision was unfair and completely unnecessary.",
+        "features": {
+            "valence": 0.14231379604561661,
+            "arousal": 0.7223090998342511,
+            "dominance": 0.5041375668602918,
+            "warmth": 0.231524036659272,
+            "darkness": 0.5255617552649996,
+            "tension": 0.33028790786809836,
+            "organicness": 0.6530793193911116,
+            "nostalgia": 0.6032935880777304,
+            "playfulness": 0.21714655786934864,
+            "cinematic": 0.2308137248081471
+        }
+    },
+    {
+        "id": "anger_09",
+        "category": "anger",
+        "text": "I strongly disagree with what happened.",
+        "features": {
+            "valence": 0.18221072187136023,
+            "arousal": 0.6245900862741524,
+            "dominance": 0.3134959377613815,
+            "warmth": 0.2752350921882581,
+            "darkness": 0.6642154229629895,
+            "tension": 0.5539125880945626,
+            "organicness": 0.37635172618635454,
+            "nostalgia": 0.7124608275406262,
+            "playfulness": 0.37491002917365945,
+            "cinematic": 0.5853322060229587
+        }
+    },
+    {
+        "id": "anger_10",
+        "category": "anger",
+        "text": "The constant interruptions are driving me crazy.",
+        "features": {
+            "valence": 0.15238379200285518,
+            "arousal": 0.7616545538128225,
+            "dominance": 0.34373567840164204,
+            "warmth": 0.3173231018201353,
+            "darkness": 0.5267565333768767,
+            "tension": 0.5353388373363316,
+            "organicness": 0.3009797135756568,
+            "nostalgia": 0.3117957936993239,
+            "playfulness": 0.3652638465875007,
+            "cinematic": 0.4268913242360708
+        }
+    },
+    {
+        "id": "fear_01",
+        "category": "fear",
+        "text": "I am terrified of what might happen next.",
+        "features": {
+            "valence": 0.07729457823917402,
+            "arousal": 0.897166585752805,
+            "dominance": 0.39110118735720834,
+            "warmth": 0.21564393332739198,
+            "darkness": 0.9233460947785409,
+            "tension": 0.9214386448414928,
+            "organicness": 0.30442262531730785,
+            "nostalgia": 0.10492477858480317,
+            "playfulness": 0.7779095491626451,
+            "cinematic": 0.8116537185028511
+        }
+    },
+    {
+        "id": "fear_02",
+        "category": "fear",
+        "text": "Walking alone in the dark makes me nervous.",
+        "features": {
+            "valence": 0.07661571414572699,
+            "arousal": 0.8973301342144879,
+            "dominance": 0.26016299681383404,
+            "warmth": 0.22695581242173687,
+            "darkness": 0.8353510919926438,
+            "tension": 0.5650374080532932,
+            "organicness": 0.7184765515447733,
+            "nostalgia": 0.4296838535061434,
+            "playfulness": 0.6040759947330278,
+            "cinematic": 0.752493718162196
+        }
+    },
+    {
+        "id": "fear_03",
+        "category": "fear",
+        "text": "I fear that something terrible is about to happen.",
+        "features": {
+            "valence": 0.07722876657382222,
+            "arousal": 0.8961963107842498,
+            "dominance": 0.47062831351990037,
+            "warmth": 0.1651440386970951,
+            "darkness": 0.9331686165420546,
+            "tension": 0.941070256076995,
+            "organicness": 0.35416519269379376,
+            "nostalgia": 0.1682243459199199,
+            "playfulness": 0.5718940371182265,
+            "cinematic": 0.5747165927380551
+        }
+    },
+    {
+        "id": "fear_04",
+        "category": "fear",
+        "text": "My heart races whenever I hear strange noises.",
+        "features": {
+            "valence": 0.10536181045248627,
+            "arousal": 0.887757368858987,
+            "dominance": 0.40021818281999616,
+            "warmth": 0.40826243184634603,
+            "darkness": 0.6326382561907614,
+            "tension": 0.5179661169721701,
+            "organicness": 0.5540516798340241,
+            "nostalgia": 0.7273352428024344,
+            "playfulness": 0.6655991817817528,
+            "cinematic": 0.7347934106931732
+        }
+    },
+    {
+        "id": "fear_05",
+        "category": "fear",
+        "text": "I feel anxious about the uncertain future.",
+        "features": {
+            "valence": 0.07736582800192099,
+            "arousal": 0.8967656389551452,
+            "dominance": 0.32488112118893403,
+            "warmth": 0.1857701321379709,
+            "darkness": 0.7353235413554003,
+            "tension": 0.8449886117836309,
+            "organicness": 0.31622108456462167,
+            "nostalgia": 0.05802660926676446,
+            "playfulness": 0.28216905803962444,
+            "cinematic": 0.40601918399829395
+        }
+    },
+    {
+        "id": "fear_06",
+        "category": "fear",
+        "text": "The possibility of losing everything scares me.",
+        "features": {
+            "valence": 0.07771522899791872,
+            "arousal": 0.8964148296270286,
+            "dominance": 0.3917818030359201,
+            "warmth": 0.2258297481999093,
+            "darkness": 0.9143941762579367,
+            "tension": 0.823533100230674,
+            "organicness": 0.5184085981134533,
+            "nostalgia": 0.3123544747251825,
+            "playfulness": 0.6942652390969329,
+            "cinematic": 0.7680680570241433
+        }
+    },
+    {
+        "id": "fear_07",
+        "category": "fear",
+        "text": "I am worried about the dangerous situation.",
+        "features": {
+            "valence": 0.07777902412523374,
+            "arousal": 0.8961921042608865,
+            "dominance": 0.5124271692430363,
+            "warmth": 0.2890248295230337,
+            "darkness": 0.8315809358463913,
+            "tension": 0.7828736176502231,
+            "organicness": 0.2589333943410469,
+            "nostalgia": 0.06044997686182425,
+            "playfulness": 0.34303904048059475,
+            "cinematic": 0.4859351899163555
+        }
+    },
+    {
+        "id": "fear_08",
+        "category": "fear",
+        "text": "Something about this place makes me uncomfortable.",
+        "features": {
+            "valence": 0.1517710839618973,
+            "arousal": 0.4240689844236682,
+            "dominance": 0.36686039083712546,
+            "warmth": 0.2611677588347897,
+            "darkness": 0.660201531751775,
+            "tension": 0.3264276310007362,
+            "organicness": 0.5245389107550098,
+            "nostalgia": 0.4250626560689485,
+            "playfulness": 0.4861492644045585,
+            "cinematic": 0.654919613114726
+        }
+    },
+    {
+        "id": "fear_09",
+        "category": "fear",
+        "text": "I feel nervous before entering the abandoned building.",
+        "features": {
+            "valence": 0.07708703897681357,
+            "arousal": 0.8968293503538559,
+            "dominance": 0.34247153224766985,
+            "warmth": 0.28009738939466966,
+            "darkness": 0.8080290499501142,
+            "tension": 0.6125757575305116,
+            "organicness": 0.3846070246027037,
+            "nostalgia": 0.5187535485984778,
+            "playfulness": 0.4102432706006778,
+            "cinematic": 0.5086743621077247
+        }
+    },
+    {
+        "id": "fear_10",
+        "category": "fear",
+        "text": "The sudden silence made everyone feel uneasy.",
+        "features": {
+            "valence": 0.08115815189502901,
+            "arousal": 0.8900211616462805,
+            "dominance": 0.3404319920885155,
+            "warmth": 0.22730392010409098,
+            "darkness": 0.873901434598955,
+            "tension": 0.48792324453578534,
+            "organicness": 0.5789978740441509,
+            "nostalgia": 0.6588867257205282,
+            "playfulness": 0.46331426750318017,
+            "cinematic": 0.6586473578007268
+        }
+    },
+    {
+        "id": "nature_01",
+        "category": "nature",
+        "text": "Birds sing peacefully in the green forest.",
+        "features": {
+            "valence": 0.7836475914756112,
+            "arousal": 0.582005590259364,
+            "dominance": 0.5996978279742311,
+            "warmth": 0.745534603208762,
+            "darkness": 0.31955973073777244,
+            "tension": 0.1685844898442321,
+            "organicness": 0.9428334821952609,
+            "nostalgia": 0.5495913413644032,
+            "playfulness": 0.6893272660356714,
+            "cinematic": 0.7040748654390442
+        }
+    },
+    {
+        "id": "nature_02",
+        "category": "nature",
+        "text": "The sunlight passes gently through the trees.",
+        "features": {
+            "valence": 0.7304663390889902,
+            "arousal": 0.5293979054103553,
+            "dominance": 0.4466721683981243,
+            "warmth": 0.6593121356127307,
+            "darkness": 0.1977279497688498,
+            "tension": 0.22828109397821333,
+            "organicness": 0.9454446125530755,
+            "nostalgia": 0.584078711480171,
+            "playfulness": 0.5034947869273244,
+            "cinematic": 0.763537090993669
+        }
+    },
+    {
+        "id": "nature_03",
+        "category": "nature",
+        "text": "Fresh flowers bloom beside the flowing river.",
+        "features": {
+            "valence": 0.4557816534626204,
+            "arousal": 0.36189777904319265,
+            "dominance": 0.5183837747623328,
+            "warmth": 0.7519360179173137,
+            "darkness": 0.17179533577481487,
+            "tension": 0.24530866547716143,
+            "organicness": 0.9605849553388721,
+            "nostalgia": 0.8214927910185517,
+            "playfulness": 0.5860906872995469,
+            "cinematic": 0.8873439499977221
+        }
+    },
+    {
+        "id": "nature_04",
+        "category": "nature",
+        "text": "The mountains are covered with lush green vegetation.",
+        "features": {
+            "valence": 0.8002705957482514,
+            "arousal": 0.632765549302422,
+            "dominance": 0.5745171025738445,
+            "warmth": 0.6505400805336722,
+            "darkness": 0.22923103585497479,
+            "tension": 0.22767307712746246,
+            "organicness": 0.9781925448806474,
+            "nostalgia": 0.5336334316961449,
+            "playfulness": 0.5202159166129142,
+            "cinematic": 0.9205374505004937
+        }
+    },
+    {
+        "id": "nature_05",
+        "category": "nature",
+        "text": "A gentle breeze moves through the tall grass.",
+        "features": {
+            "valence": 0.6897716211873912,
+            "arousal": 0.472610967712156,
+            "dominance": 0.5802424910618977,
+            "warmth": 0.537910829981872,
+            "darkness": 0.3765091384085269,
+            "tension": 0.2652599068646423,
+            "organicness": 0.8693121562015983,
+            "nostalgia": 0.5794794594777308,
+            "playfulness": 0.5213819457088579,
+            "cinematic": 0.7371494258999022
+        }
+    },
+    {
+        "id": "nature_06",
+        "category": "nature",
+        "text": "The forest smells fresh after the rainfall.",
+        "features": {
+            "valence": 0.3893057217157273,
+            "arousal": 0.28419561997342474,
+            "dominance": 0.4915063170797315,
+            "warmth": 0.5506863867601449,
+            "darkness": 0.41201853484311896,
+            "tension": 0.17768618240533307,
+            "organicness": 0.981595111764411,
+            "nostalgia": 0.7636133883365025,
+            "playfulness": 0.7273910182342743,
+            "cinematic": 0.8581110923923418
+        }
+    },
+    {
+        "id": "nature_07",
+        "category": "nature",
+        "text": "Clear water flows between the rocks.",
+        "features": {
+            "valence": 0.3074699491973323,
+            "arousal": 0.3323796921237979,
+            "dominance": 0.5573751389916181,
+            "warmth": 0.5797604582327291,
+            "darkness": 0.5082656288453802,
+            "tension": 0.4044752328129897,
+            "organicness": 0.8670790786758054,
+            "nostalgia": 0.5040325393118364,
+            "playfulness": 0.4578607047340325,
+            "cinematic": 0.7367140132271964
+        }
+    },
+    {
+        "id": "nature_08",
+        "category": "nature",
+        "text": "The garden is filled with colourful flowers.",
+        "features": {
+            "valence": 0.9295425057590576,
+            "arousal": 0.7369358377443922,
+            "dominance": 0.5061546510070759,
+            "warmth": 0.8166354438366423,
+            "darkness": 0.13645233928643163,
+            "tension": 0.35492147454395856,
+            "organicness": 0.9276603865566843,
+            "nostalgia": 0.6797883761514473,
+            "playfulness": 0.5726408924496632,
+            "cinematic": 0.8238444391282286
+        }
+    },
+    {
+        "id": "nature_09",
+        "category": "nature",
+        "text": "Wild animals move quietly through the forest.",
+        "features": {
+            "valence": 0.31644672990994205,
+            "arousal": 0.39970081000126945,
+            "dominance": 0.5241309728886413,
+            "warmth": 0.493752864261816,
+            "darkness": 0.6899673691262918,
+            "tension": 0.3943833437514412,
+            "organicness": 0.8913369476690735,
+            "nostalgia": 0.5717934422268601,
+            "playfulness": 0.6190497697476509,
+            "cinematic": 0.7199964682138663
+        }
+    },
+    {
+        "id": "nature_10",
+        "category": "nature",
+        "text": "The peaceful landscape is surrounded by trees and hills.",
+        "features": {
+            "valence": 0.9200996007187691,
+            "arousal": 0.7287743350530484,
+            "dominance": 0.5349114311453091,
+            "warmth": 0.6538074567908194,
+            "darkness": 0.269333906913222,
+            "tension": 0.13795178441079559,
+            "organicness": 0.9394469064019314,
+            "nostalgia": 0.4189525147260624,
+            "playfulness": 0.5293664890677376,
+            "cinematic": 0.9148775492731559
+        }
+    },
+    {
+        "id": "nostalgia_01",
+        "category": "nostalgia",
+        "text": "I miss playing outside with my childhood friends.",
+        "features": {
+            "valence": 0.11015599016344063,
+            "arousal": 0.2061996041117215,
+            "dominance": 0.1812571121949438,
+            "warmth": 0.42814757190807984,
+            "darkness": 0.5475880761105347,
+            "tension": 0.3152439182995432,
+            "organicness": 0.5550625476752142,
+            "nostalgia": 0.9745567650236653,
+            "playfulness": 0.8467669196217281,
+            "cinematic": 0.7512811554884127
+        }
+    },
+    {
+        "id": "nostalgia_02",
+        "category": "nostalgia",
+        "text": "That old photograph reminds me of my school days.",
+        "features": {
+            "valence": 0.4671289830796692,
+            "arousal": 0.16066019951841462,
+            "dominance": 0.4501174848875081,
+            "warmth": 0.5121908311379136,
+            "darkness": 0.446456670445966,
+            "tension": 0.42970379143037724,
+            "organicness": 0.4413582448783996,
+            "nostalgia": 0.9642765590877768,
+            "playfulness": 0.7575146415748395,
+            "cinematic": 0.8046580661500604
+        }
+    },
+    {
+        "id": "nostalgia_03",
+        "category": "nostalgia",
+        "text": "I wish I could visit my childhood home again.",
+        "features": {
+            "valence": 0.12885206774236324,
+            "arousal": 0.23037960859107764,
+            "dominance": 0.40575115962765534,
+            "warmth": 0.597507478134404,
+            "darkness": 0.3655805005755417,
+            "tension": 0.34059805085554196,
+            "organicness": 0.5587929918362292,
+            "nostalgia": 0.9751146426857914,
+            "playfulness": 0.759522423400985,
+            "cinematic": 0.747832826877692
+        }
+    },
+    {
+        "id": "nostalgia_04",
+        "category": "nostalgia",
+        "text": "The familiar smell reminds me of my grandmother.",
+        "features": {
+            "valence": 0.18563686294372655,
+            "arousal": 0.3931776852779579,
+            "dominance": 0.41379739239333063,
+            "warmth": 0.5113000847291319,
+            "darkness": 0.5749709556564602,
+            "tension": 0.48376828284899337,
+            "organicness": 0.7506660963139515,
+            "nostalgia": 0.9683525059137061,
+            "playfulness": 0.7029576284000942,
+            "cinematic": 0.7946206606628079
+        }
+    },
+    {
+        "id": "nostalgia_05",
+        "category": "nostalgia",
+        "text": "Those songs take me back to simpler times.",
+        "features": {
+            "valence": 0.5390060232173446,
+            "arousal": 0.18352040385678908,
+            "dominance": 0.2499659225992717,
+            "warmth": 0.3109925786472336,
+            "darkness": 0.6416478898168213,
+            "tension": 0.5177754769464091,
+            "organicness": 0.47938273435612977,
+            "nostalgia": 0.9816832093542802,
+            "playfulness": 0.5774866846872229,
+            "cinematic": 0.5042245649312056
+        }
+    },
+    {
+        "id": "nostalgia_06",
+        "category": "nostalgia",
+        "text": "I often remember the summers spent with my cousins.",
+        "features": {
+            "valence": 0.6830012542865984,
+            "arousal": 0.49536252322066543,
+            "dominance": 0.37530036402048234,
+            "warmth": 0.581022038783419,
+            "darkness": 0.305500121502181,
+            "tension": 0.1981813740413062,
+            "organicness": 0.7235947564177763,
+            "nostalgia": 0.9712326578758811,
+            "playfulness": 0.705912391762214,
+            "cinematic": 0.6301996816872177
+        }
+    },
+    {
+        "id": "nostalgia_07",
+        "category": "nostalgia",
+        "text": "The old playground brings back so many memories.",
+        "features": {
+            "valence": 0.6454393863231225,
+            "arousal": 0.3800685253516738,
+            "dominance": 0.3513402963029252,
+            "warmth": 0.6868126426642676,
+            "darkness": 0.4121891152715204,
+            "tension": 0.586954406559133,
+            "organicness": 0.4336629396682932,
+            "nostalgia": 0.9847744394859933,
+            "playfulness": 0.869997736639648,
+            "cinematic": 0.9176365412326336
+        }
+    },
+    {
+        "id": "nostalgia_08",
+        "category": "nostalgia",
+        "text": "I miss the days when everything felt simple.",
+        "features": {
+            "valence": 0.1388046899656662,
+            "arousal": 0.22301323817718435,
+            "dominance": 0.13800564621470202,
+            "warmth": 0.37930212667517066,
+            "darkness": 0.4522190478320096,
+            "tension": 0.2375705463589305,
+            "organicness": 0.4949661108028346,
+            "nostalgia": 0.9392663718908787,
+            "playfulness": 0.43831226346749197,
+            "cinematic": 0.16895698554537864
+        }
+    },
+    {
+        "id": "nostalgia_09",
+        "category": "nostalgia",
+        "text": "Looking through my childhood albums makes me emotional.",
+        "features": {
+            "valence": 0.1502999102961728,
+            "arousal": 0.33919522182619666,
+            "dominance": 0.3082535878467111,
+            "warmth": 0.3785252980818331,
+            "darkness": 0.574966986377198,
+            "tension": 0.4359762464181169,
+            "organicness": 0.6148932899110393,
+            "nostalgia": 0.9579265678612503,
+            "playfulness": 0.5456608661633678,
+            "cinematic": 0.82787788670332
+        }
+    },
+    {
+        "id": "nostalgia_10",
+        "category": "nostalgia",
+        "text": "That familiar street reminds me of my younger years.",
+        "features": {
+            "valence": 0.47976649276362676,
+            "arousal": 0.2576243554193034,
+            "dominance": 0.40904117260187484,
+            "warmth": 0.566695604531771,
+            "darkness": 0.4952319219710602,
+            "tension": 0.6128944842952878,
+            "organicness": 0.4682225029615085,
+            "nostalgia": 0.9767051063153009,
+            "playfulness": 0.7168337065276713,
+            "cinematic": 0.8556134612912297
+        }
+    },
+    {
+        "id": "playfulness_01",
+        "category": "playfulness",
+        "text": "We spent the afternoon laughing at silly jokes.",
+        "features": {
+            "valence": 0.9080809296300567,
+            "arousal": 0.709068037659634,
+            "dominance": 0.5086146775198574,
+            "warmth": 0.46770929884961016,
+            "darkness": 0.40007450619941,
+            "tension": 0.2625953631266028,
+            "organicness": 0.44035519971910114,
+            "nostalgia": 0.5941176200021221,
+            "playfulness": 0.9718864811267575,
+            "cinematic": 0.5390415368146821
+        }
+    },
+    {
+        "id": "playfulness_02",
+        "category": "playfulness",
+        "text": "His funny expressions made everyone laugh.",
+        "features": {
+            "valence": 0.8990955638648137,
+            "arousal": 0.7076329371787131,
+            "dominance": 0.6266883288829548,
+            "warmth": 0.570177105763302,
+            "darkness": 0.3597141447586632,
+            "tension": 0.39882168877620056,
+            "organicness": 0.5574987902622027,
+            "nostalgia": 0.7394277644686117,
+            "playfulness": 0.9579040228706522,
+            "cinematic": 0.6425102955579314
+        }
+    },
+    {
+        "id": "playfulness_03",
+        "category": "playfulness",
+        "text": "Let's play a ridiculous game and have some fun.",
+        "features": {
+            "valence": 0.7178717201314839,
+            "arousal": 0.5895619057984225,
+            "dominance": 0.5643169961899344,
+            "warmth": 0.445589423289443,
+            "darkness": 0.5493649405953105,
+            "tension": 0.48427016224160413,
+            "organicness": 0.45457986003805567,
+            "nostalgia": 0.3322188742378404,
+            "playfulness": 0.8766276909317536,
+            "cinematic": 0.48338082423240786
+        }
+    },
+    {
+        "id": "playfulness_04",
+        "category": "playfulness",
+        "text": "She enjoys making harmless jokes with her friends.",
+        "features": {
+            "valence": 0.8892171236154962,
+            "arousal": 0.6965787260589489,
+            "dominance": 0.6119877662571376,
+            "warmth": 0.44854536240165993,
+            "darkness": 0.4649885519290265,
+            "tension": 0.4049812304956605,
+            "organicness": 0.653811419793704,
+            "nostalgia": 0.34559068579087404,
+            "playfulness": 0.9223656309477279,
+            "cinematic": 0.3005646211869778
+        }
+    },
+    {
+        "id": "playfulness_05",
+        "category": "playfulness",
+        "text": "Everyone was laughing during the playful conversation.",
+        "features": {
+            "valence": 0.8478967950192497,
+            "arousal": 0.6678818805221456,
+            "dominance": 0.6530772620728993,
+            "warmth": 0.6895944307022919,
+            "darkness": 0.20191772482795856,
+            "tension": 0.22262405396215934,
+            "organicness": 0.5475697382973698,
+            "nostalgia": 0.5082177160072148,
+            "playfulness": 0.9740317629248318,
+            "cinematic": 0.4244226778311711
+        }
+    },
+    {
+        "id": "playfulness_06",
+        "category": "playfulness",
+        "text": "The children chased each other around the garden.",
+        "features": {
+            "valence": 0.14554819614436126,
+            "arousal": 0.6737890120112491,
+            "dominance": 0.39947101081809766,
+            "warmth": 0.4303264821536321,
+            "darkness": 0.6364605971068157,
+            "tension": 0.6586138210726584,
+            "organicness": 0.7974215988136671,
+            "nostalgia": 0.72760710833092,
+            "playfulness": 0.8379039686858708,
+            "cinematic": 0.8178696081551431
+        }
+    },
+    {
+        "id": "playfulness_07",
+        "category": "playfulness",
+        "text": "He made a hilarious joke at the perfect moment.",
+        "features": {
+            "valence": 0.7956920254816033,
+            "arousal": 0.6436679885017028,
+            "dominance": 0.694717323914457,
+            "warmth": 0.4908050272730306,
+            "darkness": 0.35461774659352324,
+            "tension": 0.5168389637187851,
+            "organicness": 0.5336961593249818,
+            "nostalgia": 0.4253568519280703,
+            "playfulness": 0.8646856470599998,
+            "cinematic": 0.4956628836737924
+        }
+    },
+    {
+        "id": "playfulness_08",
+        "category": "playfulness",
+        "text": "We decided to turn the boring task into a fun challenge.",
+        "features": {
+            "valence": 0.9235466058107479,
+            "arousal": 0.7290401089859972,
+            "dominance": 0.4619030371289043,
+            "warmth": 0.43857363060849847,
+            "darkness": 0.43427974085706345,
+            "tension": 0.4486123718753518,
+            "organicness": 0.37904569268619037,
+            "nostalgia": 0.12294362453100022,
+            "playfulness": 0.6203392683625145,
+            "cinematic": 0.15572887345810071
+        }
+    },
+    {
+        "id": "playfulness_09",
+        "category": "playfulness",
+        "text": "Their conversation was full of jokes and laughter.",
+        "features": {
+            "valence": 0.9024977055686155,
+            "arousal": 0.7062774814454269,
+            "dominance": 0.6242417699541412,
+            "warmth": 0.5067064241734545,
+            "darkness": 0.3199793922763844,
+            "tension": 0.4676914549789094,
+            "organicness": 0.577218647358969,
+            "nostalgia": 0.642739572573341,
+            "playfulness": 0.948004152531574,
+            "cinematic": 0.4022027132249532
+        }
+    },
+    {
+        "id": "playfulness_10",
+        "category": "playfulness",
+        "text": "I love playful conversations that make people smile.",
+        "features": {
+            "valence": 0.9424674476296127,
+            "arousal": 0.7458446870190081,
+            "dominance": 0.7601695944809228,
+            "warmth": 0.8233600943278724,
+            "darkness": 0.0789263470365308,
+            "tension": 0.16845190515552372,
+            "organicness": 0.6733204817276307,
+            "nostalgia": 0.4736330352811971,
+            "playfulness": 0.9500986500338092,
+            "cinematic": 0.31760875402172767
+        }
+    },
+    {
+        "id": "cinematic_01",
+        "category": "cinematic",
+        "text": "A lone figure walks through the foggy city at midnight.",
+        "features": {
+            "valence": 0.11132921797249645,
+            "arousal": 0.8210092612185894,
+            "dominance": 0.3309377697875998,
+            "warmth": 0.32845927914847806,
+            "darkness": 0.760040135438978,
+            "tension": 0.5841997756515114,
+            "organicness": 0.6642295142663157,
+            "nostalgia": 0.4838678672011607,
+            "playfulness": 0.5984190086376396,
+            "cinematic": 0.772832066690858
+        }
+    },
+    {
+        "id": "cinematic_02",
+        "category": "cinematic",
+        "text": "The camera slowly moves toward the abandoned mansion.",
+        "features": {
+            "valence": 0.23637645087431525,
+            "arousal": 0.5682464190047011,
+            "dominance": 0.39708110124422086,
+            "warmth": 0.47581967072265097,
+            "darkness": 0.7688924703734978,
+            "tension": 0.6982214485664746,
+            "organicness": 0.4539623862852454,
+            "nostalgia": 0.7440549747953005,
+            "playfulness": 0.5415606214613201,
+            "cinematic": 0.847476379872444
+        }
+    },
+    {
+        "id": "cinematic_03",
+        "category": "cinematic",
+        "text": "Golden sunlight illuminates the battlefield.",
+        "features": {
+            "valence": 0.5202767891930666,
+            "arousal": 0.39112625926980893,
+            "dominance": 0.5735906698674266,
+            "warmth": 0.6008870787803049,
+            "darkness": 0.2829262971748278,
+            "tension": 0.42470956732005527,
+            "organicness": 0.666177199763919,
+            "nostalgia": 0.5290706530311944,
+            "playfulness": 0.5641097689803203,
+            "cinematic": 0.8983587230844673
+        }
+    },
+    {
+        "id": "cinematic_04",
+        "category": "cinematic",
+        "text": "A dramatic storm approaches the isolated village.",
+        "features": {
+            "valence": 0.10976861613185424,
+            "arousal": 0.8811574568186535,
+            "dominance": 0.32665875463870025,
+            "warmth": 0.258334325163974,
+            "darkness": 0.7987657727855865,
+            "tension": 0.6764855664056605,
+            "organicness": 0.6960124987195564,
+            "nostalgia": 0.5293557601035075,
+            "playfulness": 0.5094809938439191,
+            "cinematic": 0.8865779819332705
+        }
+    },
+    {
+        "id": "cinematic_05",
+        "category": "cinematic",
+        "text": "The final scene fades into complete darkness.",
+        "features": {
+            "valence": 0.18420432505160317,
+            "arousal": 0.32051334365881073,
+            "dominance": 0.32219245279323305,
+            "warmth": 0.29962711693629074,
+            "darkness": 0.8719767340467145,
+            "tension": 0.7689323981306346,
+            "organicness": 0.6289803581859692,
+            "nostalgia": 0.6151856801180858,
+            "playfulness": 0.5082975085821162,
+            "cinematic": 0.9324340212532973
+        }
+    },
+    {
+        "id": "cinematic_06",
+        "category": "cinematic",
+        "text": "A mysterious character stands beneath the flickering streetlight.",
+        "features": {
+            "valence": 0.15266582943400575,
+            "arousal": 0.8123791459055254,
+            "dominance": 0.4662273933976122,
+            "warmth": 0.34979406952414027,
+            "darkness": 0.8261577518514704,
+            "tension": 0.8912493849238223,
+            "organicness": 0.38278490756167066,
+            "nostalgia": 0.5682928070695921,
+            "playfulness": 0.6724627053216155,
+            "cinematic": 0.8178541699059704
+        }
+    },
+    {
+        "id": "cinematic_07",
+        "category": "cinematic",
+        "text": "The enormous mountains rise behind the ancient castle.",
+        "features": {
+            "valence": 0.13842682357124497,
+            "arousal": 0.8285909251836124,
+            "dominance": 0.586052875474251,
+            "warmth": 0.5304455006551834,
+            "darkness": 0.5055245296930786,
+            "tension": 0.6733011842134706,
+            "organicness": 0.6066039366457007,
+            "nostalgia": 0.5880291697442998,
+            "playfulness": 0.6998613659632416,
+            "cinematic": 0.9842996483156565
+        }
+    },
+    {
+        "id": "cinematic_08",
+        "category": "cinematic",
+        "text": "A dramatic silence fills the empty theatre.",
+        "features": {
+            "valence": 0.14542618657616257,
+            "arousal": 0.5314375003667228,
+            "dominance": 0.2318519066030547,
+            "warmth": 0.23339540974796646,
+            "darkness": 0.8630307590744791,
+            "tension": 0.5713526027427905,
+            "organicness": 0.6332429529779798,
+            "nostalgia": 0.4560751350787967,
+            "playfulness": 0.2795529287778098,
+            "cinematic": 0.5312181753251807
+        }
+    },
+    {
+        "id": "cinematic_09",
+        "category": "cinematic",
+        "text": "The scene unfolds beneath a blood-red sunset.",
+        "features": {
+            "valence": 0.1522840282802579,
+            "arousal": 0.3612321294167036,
+            "dominance": 0.3713707355612664,
+            "warmth": 0.4445126237757593,
+            "darkness": 0.5712740653076079,
+            "tension": 0.7839418270114237,
+            "organicness": 0.7051187155458902,
+            "nostalgia": 0.6702209352606877,
+            "playfulness": 0.39365734928923724,
+            "cinematic": 0.9482274305411171
+        }
+    },
+    {
+        "id": "cinematic_10",
+        "category": "cinematic",
+        "text": "A distant silhouette disappears into the mist.",
+        "features": {
+            "valence": 0.2351758360137325,
+            "arousal": 0.5837364286229361,
+            "dominance": 0.40051798013493906,
+            "warmth": 0.29373699899496536,
+            "darkness": 0.7666194936741267,
+            "tension": 0.5012998253627745,
+            "organicness": 0.7594398348736671,
+            "nostalgia": 0.7548603337318709,
+            "playfulness": 0.4832625162326976,
+            "cinematic": 0.8849369207880501
+        }
+    },
+    {
+        "id": "neutral_01",
+        "category": "neutral",
+        "text": "The meeting starts at ten in the morning.",
+        "features": {
+            "valence": 0.18740372192342486,
+            "arousal": 0.7395902203524614,
+            "dominance": 0.5441183351918234,
+            "warmth": 0.6462730230953495,
+            "darkness": 0.3623909106528725,
+            "tension": 0.5122099677293503,
+            "organicness": 0.602873961361335,
+            "nostalgia": 0.14046381553037118,
+            "playfulness": 0.4638836801265453,
+            "cinematic": 0.3024039268082273
+        }
+    },
+    {
+        "id": "neutral_02",
+        "category": "neutral",
+        "text": "There are five books on the table.",
+        "features": {
+            "valence": 0.5038148094298988,
+            "arousal": 0.14523994862031311,
+            "dominance": 0.44417379189379097,
+            "warmth": 0.6143538859345428,
+            "darkness": 0.5049599123212306,
+            "tension": 0.6431579849036783,
+            "organicness": 0.6508438020159815,
+            "nostalgia": 0.4359925247392613,
+            "playfulness": 0.44483792591362215,
+            "cinematic": 0.4154721045252381
+        }
+    },
+    {
+        "id": "neutral_03",
+        "category": "neutral",
+        "text": "The train arrives at the station every hour.",
+        "features": {
+            "valence": 0.41834930610658033,
+            "arousal": 0.3347563983452246,
+            "dominance": 0.5697371648539236,
+            "warmth": 0.6343823288366971,
+            "darkness": 0.37987441322173754,
+            "tension": 0.3550187339968254,
+            "organicness": 0.277911831002772,
+            "nostalgia": 0.35508299450079095,
+            "playfulness": 0.40991589130429995,
+            "cinematic": 0.44754536432206826
+        }
+    },
+    {
+        "id": "neutral_04",
+        "category": "neutral",
+        "text": "I bought groceries from the nearby shop.",
+        "features": {
+            "valence": 0.7784286331651438,
+            "arousal": 0.6521148707198505,
+            "dominance": 0.5400967984093913,
+            "warmth": 0.48783751081533566,
+            "darkness": 0.3798161972184063,
+            "tension": 0.4830144045151268,
+            "organicness": 0.47160428917533015,
+            "nostalgia": 0.7066979944661147,
+            "playfulness": 0.8232421244417387,
+            "cinematic": 0.5595651906162136
+        }
+    },
+    {
+        "id": "neutral_05",
+        "category": "neutral",
+        "text": "The computer needs a software update.",
+        "features": {
+            "valence": 0.4211215661251334,
+            "arousal": 0.16651361840777462,
+            "dominance": 0.4545531393405974,
+            "warmth": 0.5998512970033087,
+            "darkness": 0.44185844308851496,
+            "tension": 0.5365236477235547,
+            "organicness": 0.22985858663728634,
+            "nostalgia": 0.3941217090247451,
+            "playfulness": 0.45024184529840994,
+            "cinematic": 0.24660890249957662
+        }
+    },
+    {
+        "id": "neutral_06",
+        "category": "neutral",
+        "text": "The classroom has thirty students.",
+        "features": {
+            "valence": 0.5597504433188522,
+            "arousal": 0.36556175053213913,
+            "dominance": 0.4991656149100949,
+            "warmth": 0.5835683533043016,
+            "darkness": 0.4062640378397511,
+            "tension": 0.5813940373652658,
+            "organicness": 0.26879129545052977,
+            "nostalgia": 0.37109335908302515,
+            "playfulness": 0.39678202666542534,
+            "cinematic": 0.30541501850785996
+        }
+    },
+    {
+        "id": "neutral_07",
+        "category": "neutral",
+        "text": "Water boils at approximately one hundred degrees Celsius.",
+        "features": {
+            "valence": 0.4292474609555673,
+            "arousal": 0.21346675875682614,
+            "dominance": 0.5782023600860912,
+            "warmth": 0.4992526048773055,
+            "darkness": 0.3637086058823103,
+            "tension": 0.2125637834609365,
+            "organicness": 0.5171575730263166,
+            "nostalgia": 0.49588683213009316,
+            "playfulness": 0.48986011645574284,
+            "cinematic": 0.3536083067001375
+        }
+    },
+    {
+        "id": "neutral_08",
+        "category": "neutral",
+        "text": "The assignment must be submitted on Friday.",
+        "features": {
+            "valence": 0.5066050552841773,
+            "arousal": 0.1697672209020244,
+            "dominance": 0.7188762348193104,
+            "warmth": 0.6788491628059765,
+            "darkness": 0.41374624727910375,
+            "tension": 0.49766959633598695,
+            "organicness": 0.3877250598582153,
+            "nostalgia": 0.06648635182993616,
+            "playfulness": 0.10017384788722473,
+            "cinematic": 0.06774016233694434
+        }
+    },
+    {
+        "id": "neutral_09",
+        "category": "neutral",
+        "text": "The library closes at eight in the evening.",
+        "features": {
+            "valence": 0.16196709990742703,
+            "arousal": 0.24221586276590898,
+            "dominance": 0.3275906840328065,
+            "warmth": 0.5664596018688527,
+            "darkness": 0.5370205580532723,
+            "tension": 0.39248559673545946,
+            "organicness": 0.5116299812039644,
+            "nostalgia": 0.5416746764618736,
+            "playfulness": 0.4274824603843227,
+            "cinematic": 0.5000449363141042
+        }
+    },
+    {
+        "id": "neutral_10",
+        "category": "neutral",
+        "text": "My phone battery is currently at sixty percent.",
+        "features": {
+            "valence": 0.4843285913865127,
+            "arousal": 0.15005644850061642,
+            "dominance": 0.440820194608171,
+            "warmth": 0.4494636744477294,
+            "darkness": 0.392854126174875,
+            "tension": 0.36032626122974964,
+            "organicness": 0.33952175514272415,
+            "nostalgia": 0.2999534682668633,
+            "playfulness": 0.5071262399007497,
+            "cinematic": 0.574940188937363
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_01",
+        "category": "sarcasm_ambiguity",
+        "text": "Wonderful, another assignment to finish tonight.",
+        "features": {
+            "valence": 0.7331911579445725,
+            "arousal": 0.7389569667602205,
+            "dominance": 0.7320931461654917,
+            "warmth": 0.6315361845181143,
+            "darkness": 0.3259172493898265,
+            "tension": 0.38387729265523296,
+            "organicness": 0.450142592519465,
+            "nostalgia": 0.20024752112253327,
+            "playfulness": 0.22956768108880915,
+            "cinematic": 0.08962445932018609
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_02",
+        "category": "sarcasm_ambiguity",
+        "text": "I just love waiting for hours without any updates.",
+        "features": {
+            "valence": 0.5109344773061593,
+            "arousal": 0.4350802597757106,
+            "dominance": 0.31771454832497736,
+            "warmth": 0.6054825425541108,
+            "darkness": 0.4347300527386917,
+            "tension": 0.19715002503969856,
+            "organicness": 0.550637869867127,
+            "nostalgia": 0.24352555941691412,
+            "playfulness": 0.5655205447582715,
+            "cinematic": 0.4299748018140594
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_03",
+        "category": "sarcasm_ambiguity",
+        "text": "What a brilliant idea, completely wasting everyone's time.",
+        "features": {
+            "valence": 0.35998060938152243,
+            "arousal": 0.5969068586470984,
+            "dominance": 0.49973963948457273,
+            "warmth": 0.5081858500688076,
+            "darkness": 0.33410730248678766,
+            "tension": 0.2841312788032668,
+            "organicness": 0.3496135540747804,
+            "nostalgia": 0.17222908781149154,
+            "playfulness": 0.445914034076938,
+            "cinematic": 0.16978012694834288
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_04",
+        "category": "sarcasm_ambiguity",
+        "text": "I am fine, everything is absolutely perfect.",
+        "features": {
+            "valence": 0.5998889474137201,
+            "arousal": 0.3913050602069111,
+            "dominance": 0.3662548655627001,
+            "warmth": 0.596779718616396,
+            "darkness": 0.2677119901977302,
+            "tension": 0.0907756227196273,
+            "organicness": 0.6347761415284476,
+            "nostalgia": 0.24633425647407647,
+            "playfulness": 0.3390476310532646,
+            "cinematic": 0.2299904400822099
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_05",
+        "category": "sarcasm_ambiguity",
+        "text": "That was exactly what I needed today.",
+        "features": {
+            "valence": 0.506474274486133,
+            "arousal": 0.15365029279674697,
+            "dominance": 0.5700674721452667,
+            "warmth": 0.5972549597946359,
+            "darkness": 0.3319656890556857,
+            "tension": 0.3865377118280411,
+            "organicness": 0.4216653166582397,
+            "nostalgia": 0.43676043681003524,
+            "playfulness": 0.41013729866499576,
+            "cinematic": 0.22887782662059453
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_06",
+        "category": "sarcasm_ambiguity",
+        "text": "Some days are good, and some days are difficult.",
+        "features": {
+            "valence": 0.5119582066236564,
+            "arousal": 0.3077823074322549,
+            "dominance": 0.45679178132086545,
+            "warmth": 0.4345645828744321,
+            "darkness": 0.3642636155044949,
+            "tension": 0.2830073543933238,
+            "organicness": 0.5403608402194553,
+            "nostalgia": 0.5935005031677261,
+            "playfulness": 0.2813058792597985,
+            "cinematic": 0.15439373481193885
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_07",
+        "category": "sarcasm_ambiguity",
+        "text": "I do not know whether to laugh or cry.",
+        "features": {
+            "valence": 0.2655860268946346,
+            "arousal": 0.20348114418838495,
+            "dominance": 0.43074767241127354,
+            "warmth": 0.40811923619685203,
+            "darkness": 0.4898970096452928,
+            "tension": 0.35411762599579083,
+            "organicness": 0.5082066455689664,
+            "nostalgia": 0.37957601601069607,
+            "playfulness": 0.7418340857097113,
+            "cinematic": 0.4873997132640044
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_08",
+        "category": "sarcasm_ambiguity",
+        "text": "It was an interesting experience, to say the least.",
+        "features": {
+            "valence": 0.915959015036624,
+            "arousal": 0.7247163736650104,
+            "dominance": 0.594214491542401,
+            "warmth": 0.5017681644165416,
+            "darkness": 0.5102515678541532,
+            "tension": 0.2957442242328059,
+            "organicness": 0.5983697605861759,
+            "nostalgia": 0.8098364904987401,
+            "playfulness": 0.5917196766017535,
+            "cinematic": 0.7191035939523623
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_09",
+        "category": "sarcasm_ambiguity",
+        "text": "Maybe things will improve, or maybe they will not.",
+        "features": {
+            "valence": 0.4587851146879876,
+            "arousal": 0.13642381385743046,
+            "dominance": 0.5490846733273004,
+            "warmth": 0.4651017291856769,
+            "darkness": 0.3783697406111899,
+            "tension": 0.6781957947213768,
+            "organicness": 0.39976690399476206,
+            "nostalgia": 0.1447641069103213,
+            "playfulness": 0.39000260488112004,
+            "cinematic": 0.28207136834829527
+        }
+    },
+    {
+        "id": "sarcasm_ambiguity_10",
+        "category": "sarcasm_ambiguity",
+        "text": "I expected something different, but here we are.",
+        "features": {
+            "valence": 0.5919016706097244,
+            "arousal": 0.7868094607822419,
+            "dominance": 0.6213776498569209,
+            "warmth": 0.5085232345388754,
+            "darkness": 0.3788381711163914,
+            "tension": 0.6302971199631344,
+            "organicness": 0.5974281164405821,
+            "nostalgia": 0.26523554140101563,
+            "playfulness": 0.6400645450612144,
+            "cinematic": 0.49852545986881347
+        }
+    }
+]
