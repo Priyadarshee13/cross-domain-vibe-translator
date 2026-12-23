@@ -35,6 +35,10 @@ build/
 .pytest_cache/
 .coverage
 
+# Generated image test outputs
+/backend/scripts/generated_images/
+/backend/scripts/test_landscape.png
+
 # OS
 .DS_Store
 Thumbs.db
