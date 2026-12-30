@@ -11,6 +11,12 @@ from app.services.music_service import (
     MusicService,
     SUPPORTED_EXTENSIONS,
 )
+from app.services.movie_service import MovieService
+from app.services.tmdb_service import (
+    TMDBService,
+    TMDBServiceError,
+)
+
 
 router = APIRouter()
 
@@ -33,9 +39,24 @@ class TextRequest(BaseModel):
     text: str = Field(min_length=1, max_length=10000)
 
 
+class MovieRequest(BaseModel):
+    title: str = Field(min_length=1, max_length=200)
+    year: int | None = Field(default=None, ge=1888, le=2100)
+
+
 @lru_cache(maxsize=1)
 def get_music_service():
     return MusicService.from_pretrained(device="cpu")
+
+
+@lru_cache(maxsize=1)
+def get_movie_service():
+    return MovieService.from_pretrained()
+
+
+@lru_cache(maxsize=1)
+def get_tmdb_service():
+    return TMDBService()
 
 
 @router.post("/analyze/text")
@@ -150,6 +171,69 @@ async def analyze_audio(file: UploadFile = File(...)):
         await file.close()
 
 
+@router.post("/analyze/movie")
+async def analyze_movie(payload: MovieRequest):
+
+    title = payload.title.strip()
+
+    if not title:
+        raise HTTPException(
+            status_code=400,
+            detail="Movie title cannot be empty.",
+        )
+
+    try:
+        tmdb_service = await run_in_threadpool(
+            get_tmdb_service
+        )
+
+        movie_metadata = await run_in_threadpool(
+            tmdb_service.get_movie_by_title,
+            title,
+            payload.year,
+        )
+
+        movie_service = await run_in_threadpool(
+            get_movie_service
+        )
+
+        result = await run_in_threadpool(
+            movie_service.analyze_movie,
+            movie_metadata,
+        )
+
+        response = result.model_dump()
+
+        response["modality"] = "movie"
+        response["source"] = "TMDB"
+
+        return response
+
+    except TMDBServiceError as exc:
+        if str(exc).startswith("No movie found"):
+            raise HTTPException(
+                status_code=404,
+                detail=str(exc),
+            ) from exc
+
+        raise HTTPException(
+            status_code=502,
+            detail=f"TMDB request failed: {str(exc)}",
+        ) from exc
+
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=422,
+            detail=str(exc),
+        ) from exc
+
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail="Movie analysis failed.",
+        ) from exc
+
+
 class FuseRequest(BaseModel):
     items: list[dict[str, Any]]
     weights: dict[str, float] = Field(
@@ -157,6 +241,7 @@ class FuseRequest(BaseModel):
             "text": 1.0,
             "image": 1.0,
             "audio": 1.0,
+            "movie": 1.0,
         }
     )
 
@@ -187,10 +272,11 @@ def translate(payload: TranslateRequest):
         "text",
         "image",
         "audio",
+        "movie",
     }:
         raise HTTPException(
             status_code=400,
-            detail="target_modality must be text, image or audio.",
+            detail="target_modality must be text, image, audio or movie.",
         )
 
     return {

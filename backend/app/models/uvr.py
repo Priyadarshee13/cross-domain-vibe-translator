@@ -50,7 +50,14 @@ class UVRProfile(BaseModel):
 
     schema_version: str = "2.0"
     input_id: str
-    modality: Literal["text", "image", "audio", "fused"]
+
+    modality: Literal[
+        "text",
+        "image",
+        "audio",
+        "movie",
+        "fused",
+    ]
 
     features: VibeFeatures
     confidence: VibeConfidence
