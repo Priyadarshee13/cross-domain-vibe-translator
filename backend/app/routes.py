@@ -261,6 +261,7 @@ def fuse_profile(payload: FuseRequest):
     }
 
 
+
 class TranslateRequest(BaseModel):
     source: dict[str, Any]
     target_modality: str
@@ -280,7 +281,7 @@ def translate(payload: TranslateRequest):
         )
 
     return {
+        "source": payload.source,
         "target_modality": payload.target_modality,
-        "recommendations": [],
-        "explanation": "Implement matching_service.",
+        "status": "Translation endpoint ready.",
     }
